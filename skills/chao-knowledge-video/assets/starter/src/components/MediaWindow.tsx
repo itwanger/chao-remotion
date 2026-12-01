@@ -1,7 +1,7 @@
 import React from 'react';
 import {C} from './index';
 
-/** The approved Hy4 Mac player frame, shared without changing the older video. */
+/** 极简桌面窗口外框（窄顶栏、三色点、无伪造播放控件），适合承载本地静态截图或录屏。 */
 export const MediaWindow: React.FC<{
   left: number;
   top: number;
